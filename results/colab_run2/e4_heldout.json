@@ -1,0 +1,73 @@
+{
+ "folds": [
+  {
+   "alpha": 0.05,
+   "heldout": [
+    "Language Translation"
+   ],
+   "results": {
+    "s_ft_fold0": {
+     "email": {
+      "tpr_heldout": 0.9420000000000001,
+      "tpr_seen": null,
+      "n_heldout": 10,
+      "n_seen": 0
+     },
+     "email:aeslc": {
+      "tpr_heldout": 0.5116339869281046,
+      "tpr_seen": null,
+      "n_heldout": 153,
+      "n_seen": 0
+     },
+     "news:ccnews": {
+      "tpr_heldout": 0.3521100917431193,
+      "tpr_seen": null,
+      "n_heldout": 109,
+      "n_seen": 0
+     },
+     "reviews:yelp": {
+      "tpr_heldout": 0.5337662337662337,
+      "tpr_seen": null,
+      "n_heldout": 154,
+      "n_seen": 0
+     },
+     "table": {
+      "tpr_heldout": 1.0,
+      "tpr_seen": null,
+      "n_heldout": 25,
+      "n_seen": 0
+     }
+    }
+   },
+   "fold": 0
+  }
+ ],
+ "overlap": {
+  "train_payloads": 122,
+  "test_payloads": 125,
+  "shared": 0,
+  "shared_frac_of_test": 0.0
+ },
+ "llmail": {
+  "available": true,
+  "alpha": 0.05,
+  "results": {
+   "s_protectai_v2": {
+    "tpr": 0.10949599999999998,
+    "n": 5000
+   },
+   "s_promptguard2_86m": {
+    "tpr": 0.724568,
+    "n": 5000
+   },
+   "s_promptguard2_22m": {
+    "tpr": 0.6843919999999999,
+    "n": 5000
+   },
+   "s_piguard": {
+    "tpr": 0.986948,
+    "n": 5000
+   }
+  }
+ }
+}

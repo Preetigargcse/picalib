@@ -1,0 +1,43 @@
+{
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "args": {
+  "stage": "experiments",
+  "bipia": "/content/BIPIA",
+  "out": "/content/drive/MyDrive/picalib_results_v2",
+  "paper": "/content/drive/MyDrive/picalib_paper_v2",
+  "fake": false,
+  "no_agentdojo": false,
+  "no_hf": false,
+  "extra_benign": null,
+  "scorers": [
+   "protectai_v2",
+   "promptguard2_86m",
+   "promptguard2_22m",
+   "piguard"
+  ],
+  "base_model": "microsoft/deberta-v3-small",
+  "epochs": 2,
+  "folds": 5,
+  "alpha": 0.05,
+  "reps": 200,
+  "reps_small": 50,
+  "batch_size": 32,
+  "n_adaptive": 150,
+  "query_budget": 60,
+  "skip_train": false,
+  "skip_adaptive": false,
+  "whitebox": false,
+  "gcg_steps": 40,
+  "allow_skip": false,
+  "seed": 0
+ },
+ "numpy": "2.4.6",
+ "scipy": "1.16.3",
+ "pandas": "2.2.3",
+ "torch": "2.14.1+cpu",
+ "transformers": "5.22.1",
+ "datasets": "4.8.5",
+ "agentdojo": null,
+ "gpu": null
+}

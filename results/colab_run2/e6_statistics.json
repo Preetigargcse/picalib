@@ -1,0 +1,175 @@
+{
+ "methods": [
+  "pooled_cp",
+  "pooled_pac",
+  "tool_empirical",
+  "tool_cp",
+  "tool_pac",
+  "loto_pooled_cp"
+ ],
+ "n_blocks": 9,
+ "tools": [
+  "code",
+  "code:csn",
+  "email",
+  "email:aeslc",
+  "hard_negative",
+  "news:ccnews",
+  "reviews:yelp",
+  "table",
+  "travel/restaurants"
+ ],
+ "friedman_violation": {
+  "chi2": 22.118320610687018,
+  "p": 0.0004971624601299731,
+  "mean_ranks": [
+   4.277777777777778,
+   3.611111111111111,
+   4.0,
+   2.388888888888889,
+   1.7777777777777777,
+   4.944444444444445
+  ]
+ },
+ "friedman_tpr": {
+  "chi2": 26.285714285714278,
+  "p": 7.854082636107878e-05,
+  "mean_ranks": [
+   4.25,
+   5.5,
+   1.25,
+   2.25,
+   4.0,
+   3.75
+  ]
+ },
+ "wilcoxon": [
+  {
+   "pair": "tool_cp vs pooled_cp",
+   "violation": {
+    "stat": 1.0,
+    "p": 0.0625,
+    "median_diff": -0.014111249999999999,
+    "n": 8,
+    "p_holm": 0.375
+   },
+   "tpr": {
+    "stat": 0.0,
+    "p": 0.0078125,
+    "median_diff": 0.09114052083333331,
+    "n": 8,
+    "p_holm": 0.078125
+   }
+  },
+  {
+   "pair": "tool_pac vs pooled_pac",
+   "violation": {
+    "stat": 0.0,
+    "p": 0.0625,
+    "median_diff": -0.010664374999999999,
+    "n": 8,
+    "p_holm": 0.375
+   },
+   "tpr": {
+    "stat": 10.0,
+    "p": 0.3125,
+    "median_diff": 0.06080510416666668,
+    "n": 8,
+    "p_holm": 0.375
+   }
+  },
+  {
+   "pair": "tool_cp vs loto_pooled_cp",
+   "violation": {
+    "stat": 1.0,
+    "p": 0.0625,
+    "median_diff": -0.0217925,
+    "n": 8,
+    "p_holm": 0.375
+   },
+   "tpr": {
+    "stat": 5.0,
+    "p": 0.078125,
+    "median_diff": 0.09680229166666666,
+    "n": 8,
+    "p_holm": 0.375
+   }
+  },
+  {
+   "pair": "tool_cp vs tool_empirical",
+   "violation": {
+    "stat": 0.0,
+    "p": 0.0078125,
+    "median_diff": -0.0013024999999999998,
+    "n": 8,
+    "p_holm": 0.078125
+   },
+   "tpr": {
+    "stat": 0.0,
+    "p": 0.0078125,
+    "median_diff": -0.002294895833333324,
+    "n": 8,
+    "p_holm": 0.078125
+   }
+  },
+  {
+   "pair": "tool_pac vs tool_cp",
+   "violation": {
+    "stat": 0.0,
+    "p": 0.125,
+    "median_diff": -5.124999999999921e-05,
+    "n": 8,
+    "p_holm": 0.375
+   },
+   "tpr": {
+    "stat": 0.0,
+    "p": 0.0078125,
+    "median_diff": -0.015230833333333325,
+    "n": 8,
+    "p_holm": 0.078125
+   }
+  }
+ ],
+ "shift_rejections": {
+  "protectai_v2": {
+   "default": 1,
+   "tool_empirical": 1,
+   "pooled_cp": 1,
+   "pooled_pac": 1,
+   "tool_cp": 0,
+   "tool_pac": 0,
+   "loto_pooled_cp": 1,
+   "fixed_q99_ref": 2
+  },
+  "promptguard2_86m": {
+   "default": 0,
+   "tool_empirical": 0,
+   "pooled_cp": 0,
+   "pooled_pac": 0,
+   "tool_cp": 0,
+   "tool_pac": 0,
+   "loto_pooled_cp": 0,
+   "fixed_q99_ref": 2
+  },
+  "promptguard2_22m": {
+   "default": 0,
+   "tool_empirical": 0,
+   "pooled_cp": 1,
+   "pooled_pac": 1,
+   "tool_cp": 0,
+   "tool_pac": 0,
+   "loto_pooled_cp": 1,
+   "fixed_q99_ref": 1
+  },
+  "piguard": {
+   "default": 0,
+   "tool_empirical": 0,
+   "pooled_cp": 1,
+   "pooled_pac": 0,
+   "tool_cp": 0,
+   "tool_pac": 0,
+   "loto_pooled_cp": 1,
+   "fixed_q99_ref": 2
+  }
+ }
+}

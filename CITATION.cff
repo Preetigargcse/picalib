@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "picalib: per-tool false-alarm calibration for prompt-injection detectors"
+authors:
+  - family-names: "Garg"
+    given-names: "Preeti"
+  - family-names: "Gautam"
+    given-names: "Madhu"
+  - family-names: "Ranjan"
+    given-names: "Pallavi"
+license: MIT
+repository-code: "https://github.com/preetigargcse/picalib"
